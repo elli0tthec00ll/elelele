@@ -1,3 +1,4 @@
-<img width="507" height="678" alt="Untitled84_20261210012101" src="https://github.com/user-attachments/assets/242927bc-2c23-40ea-b76e-4e6ae8c0a054" />
+<img width="507" height="678" alt="Untitled84_20261210012925" src="https://github.com/user-attachments/assets/3b5116cc-a1d3-43af-b213-f088a0ad801b" />
+
 
 $\color{#E6B02A}\textsf{best viewed on dark mode .}$
