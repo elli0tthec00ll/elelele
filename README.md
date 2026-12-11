@@ -2,3 +2,9 @@
 
 
 $\color{#E6B02A}\textsf{best viewed on dark mode .}$
+
+<details>
+<summary> testing </summary>  
+
+meoww
+<details/>
